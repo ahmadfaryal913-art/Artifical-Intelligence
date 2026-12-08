@@ -1,0 +1,6 @@
+Fold,Minimum support,Minimum confidence,Rules retained,Default class
+1,0.005,0.5,45,good
+2,0.01,0.5,38,vgood
+3,0.005,0.5,53,vgood
+4,0.01,0.5,37,good
+5,0.01,0.5,40,vgood
